@@ -11,8 +11,8 @@ Orientador: ENIO DOS SANTOS SILVA
 # Objetivos específicos
 *  Criar ambiente simulado 3D visualmente agradável;
 *  Criar script de reinforcement learning(RL) eficiente;
-*  Integrar ambiente 3D e  script de treinamento de agente por meio de RL;
-*  Disponibilizar  visualização do treinamento por meio de interface agradável;
+*  Integrar ambiente 3D e  script RL para treinamento de modelo;
+*  Disponibilizar  visualização e estatísticas do treinamento por meio de interface agradável;
 
 
 
@@ -46,4 +46,3 @@ Clique [aqui](https://github.com/users/joaoOldenburg/projects/2/views/1?layout=b
 - Machine learning;
 - Computação científica;
 - Estatística e probabilidade.
--
