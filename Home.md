@@ -9,10 +9,10 @@ Orientador: ENIO DOS SANTOS SILVA
 > Viabilizar o treinamento de reinforcement learning voltado a veículos autonomos em ambiente 3D simulado por meio de interface voltada a ensino.
 
 # Objetivos específicos
-> Criar ambiente simulado 3D visualmente agradável;
-> Criar script de reinforcement learning(RL) eficiente;
-> Integrar ambiente 3D e  script de treinamento de agente por meio de RL;
-> Disponibilizar  visualização do treinamento por meio de interface agradável;
+*  Criar ambiente simulado 3D visualmente agradável;
+*  Criar script de reinforcement learning(RL) eficiente;
+*  Integrar ambiente 3D e  script de treinamento de agente por meio de RL;
+*  Disponibilizar  visualização do treinamento por meio de interface agradável;
 
 
 
@@ -28,24 +28,22 @@ Portanto, visando a elaboração e investigação de uma navegação inteligente
 
 
 # Cronograma
-> crie um projeto no GitHub discriminando as ações e o período em que as mesmas serão realizadas
-> coloque dentro do parênteses abaixo o link para o projeto criado
-
-Clique [aqui]() para acessar o cronograma.
+Clique [aqui](https://github.com/users/joaoOldenburg/projects/2/views/1?layout=board&visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C53945636%2C53945637%5D) para acessar o cronograma.
 
 # Lista de materiais
-> crie uma lista dos materiais que serão necessários para a execução do projeto
-> 
-> utilize preço médio do mercado mesmo que não seja necessário comprar
+* Computador IFSC
+* Computador pessoal
+* Software Unity e suas bibliotecas
+* Python e suas bibliotecas
+* Pytorch
+* Google Colab
 
-| Item | Descrição | Unidade | Valor Unitário | Quantidade | Total |
-| ---- | ------------- | --- | ------------- | ------------- | ------------- |
-|  01  | Eletroduto rígido de 3/4" branco | barra | R$ 30,00 | 1 | R$ 30,00 |
-|  02  | Fita isolante | rolo de 5 m | R$ 20,00 | 5 | R$ 100,00 |
-|    |  |   |  |  | **R$ 130,00** |
 
 # Unidades curriculares envolvidas
-> liste as unidades curriculares envolvidas com o tema escolhido
-- Disciplina 1;
-- Disciplina 2;
-- Disciplina n.
+- Processamento de Sinais digitais
+- Sinais e sistemas;
+- Programação 1 e 2;
+- Machine learning;
+- Computação científica;
+- Estatística e probabilidade.
+-
